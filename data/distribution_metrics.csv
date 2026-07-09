@@ -1,0 +1,301 @@
+brand,region,country,quarter,distribution_pct,out_of_stock_pct
+Budweiser,North America,USA,Q1 2024,96,3.4
+Budweiser,North America,USA,Q2 2024,96,1.4
+Budweiser,North America,USA,Q3 2024,96,3.4
+Budweiser,North America,USA,Q4 2024,96,3.8
+Budweiser,North America,USA,Q1 2025,96,2.2
+Budweiser,North America,Canada,Q1 2024,80,3.4
+Budweiser,North America,Canada,Q2 2024,80,1.4
+Budweiser,North America,Canada,Q3 2024,80,3.4
+Budweiser,North America,Canada,Q4 2024,80,3.8
+Budweiser,North America,Canada,Q1 2025,80,2.2
+Budweiser,North America,Mexico,Q1 2024,92,3.4
+Budweiser,North America,Mexico,Q2 2024,92,1.4
+Budweiser,North America,Mexico,Q3 2024,92,3.4
+Budweiser,North America,Mexico,Q4 2024,92,3.8
+Budweiser,North America,Mexico,Q1 2025,92,2.2
+Budweiser,EMEA,UK,Q1 2024,80,3.4
+Budweiser,EMEA,UK,Q2 2024,80,1.4
+Budweiser,EMEA,UK,Q3 2024,80,3.4
+Budweiser,EMEA,UK,Q4 2024,80,3.8
+Budweiser,EMEA,UK,Q1 2025,80,2.2
+Budweiser,EMEA,Germany,Q1 2024,84,3.4
+Budweiser,EMEA,Germany,Q2 2024,84,1.4
+Budweiser,EMEA,Germany,Q3 2024,84,3.4
+Budweiser,EMEA,Germany,Q4 2024,84,3.8
+Budweiser,EMEA,Germany,Q1 2025,84,2.2
+Budweiser,EMEA,Belgium,Q1 2024,78,3.4
+Budweiser,EMEA,Belgium,Q2 2024,78,1.4
+Budweiser,EMEA,Belgium,Q3 2024,78,3.4
+Budweiser,EMEA,Belgium,Q4 2024,78,3.8
+Budweiser,EMEA,Belgium,Q1 2025,78,2.2
+Budweiser,LATAM,Brazil,Q1 2024,88,3.4
+Budweiser,LATAM,Brazil,Q2 2024,88,1.4
+Budweiser,LATAM,Brazil,Q3 2024,88,3.4
+Budweiser,LATAM,Brazil,Q4 2024,88,3.8
+Budweiser,LATAM,Brazil,Q1 2025,88,2.2
+Budweiser,LATAM,Colombia,Q1 2024,94,3.4
+Budweiser,LATAM,Colombia,Q2 2024,94,1.4
+Budweiser,LATAM,Colombia,Q3 2024,94,3.4
+Budweiser,LATAM,Colombia,Q4 2024,94,3.8
+Budweiser,LATAM,Colombia,Q1 2025,94,2.2
+Budweiser,LATAM,Argentina,Q1 2024,96,3.4
+Budweiser,LATAM,Argentina,Q2 2024,96,1.4
+Budweiser,LATAM,Argentina,Q3 2024,96,3.4
+Budweiser,LATAM,Argentina,Q4 2024,96,3.8
+Budweiser,LATAM,Argentina,Q1 2025,96,2.2
+Budweiser,APAC,China,Q1 2024,95,3.4
+Budweiser,APAC,China,Q2 2024,95,1.4
+Budweiser,APAC,China,Q3 2024,95,3.4
+Budweiser,APAC,China,Q4 2024,95,3.8
+Budweiser,APAC,China,Q1 2025,95,2.2
+Budweiser,APAC,Japan,Q1 2024,89,3.4
+Budweiser,APAC,Japan,Q2 2024,89,1.4
+Budweiser,APAC,Japan,Q3 2024,89,3.4
+Budweiser,APAC,Japan,Q4 2024,89,3.8
+Budweiser,APAC,Japan,Q1 2025,89,2.2
+Budweiser,APAC,India,Q1 2024,88,3.4
+Budweiser,APAC,India,Q2 2024,88,1.4
+Budweiser,APAC,India,Q3 2024,88,3.4
+Budweiser,APAC,India,Q4 2024,88,3.8
+Budweiser,APAC,India,Q1 2025,88,2.2
+Corona,North America,USA,Q1 2024,79,3.4
+Corona,North America,USA,Q2 2024,79,1.4
+Corona,North America,USA,Q3 2024,79,3.4
+Corona,North America,USA,Q4 2024,79,3.8
+Corona,North America,USA,Q1 2025,79,2.2
+Corona,North America,Canada,Q1 2024,94,3.4
+Corona,North America,Canada,Q2 2024,94,1.4
+Corona,North America,Canada,Q3 2024,94,3.4
+Corona,North America,Canada,Q4 2024,94,3.8
+Corona,North America,Canada,Q1 2025,94,2.2
+Corona,North America,Mexico,Q1 2024,83,3.4
+Corona,North America,Mexico,Q2 2024,83,1.4
+Corona,North America,Mexico,Q3 2024,83,3.4
+Corona,North America,Mexico,Q4 2024,83,3.8
+Corona,North America,Mexico,Q1 2025,83,2.2
+Corona,EMEA,UK,Q1 2024,75,3.4
+Corona,EMEA,UK,Q2 2024,75,1.4
+Corona,EMEA,UK,Q3 2024,75,3.4
+Corona,EMEA,UK,Q4 2024,75,3.8
+Corona,EMEA,UK,Q1 2025,75,2.2
+Corona,EMEA,Germany,Q1 2024,86,3.4
+Corona,EMEA,Germany,Q2 2024,86,1.4
+Corona,EMEA,Germany,Q3 2024,86,3.4
+Corona,EMEA,Germany,Q4 2024,86,3.8
+Corona,EMEA,Germany,Q1 2025,86,2.2
+Corona,EMEA,Belgium,Q1 2024,94,3.4
+Corona,EMEA,Belgium,Q2 2024,94,1.4
+Corona,EMEA,Belgium,Q3 2024,94,3.4
+Corona,EMEA,Belgium,Q4 2024,94,3.8
+Corona,EMEA,Belgium,Q1 2025,94,2.2
+Corona,LATAM,Brazil,Q1 2024,74,3.4
+Corona,LATAM,Brazil,Q2 2024,74,1.4
+Corona,LATAM,Brazil,Q3 2024,74,3.4
+Corona,LATAM,Brazil,Q4 2024,74,3.8
+Corona,LATAM,Brazil,Q1 2025,74,2.2
+Corona,LATAM,Colombia,Q1 2024,85,3.4
+Corona,LATAM,Colombia,Q2 2024,85,1.4
+Corona,LATAM,Colombia,Q3 2024,85,3.4
+Corona,LATAM,Colombia,Q4 2024,85,3.8
+Corona,LATAM,Colombia,Q1 2025,85,2.2
+Corona,LATAM,Argentina,Q1 2024,82,3.4
+Corona,LATAM,Argentina,Q2 2024,82,1.4
+Corona,LATAM,Argentina,Q3 2024,82,3.4
+Corona,LATAM,Argentina,Q4 2024,82,3.8
+Corona,LATAM,Argentina,Q1 2025,82,2.2
+Corona,APAC,China,Q1 2024,88,3.4
+Corona,APAC,China,Q2 2024,88,1.4
+Corona,APAC,China,Q3 2024,88,3.4
+Corona,APAC,China,Q4 2024,88,3.8
+Corona,APAC,China,Q1 2025,88,2.2
+Corona,APAC,Japan,Q1 2024,76,3.4
+Corona,APAC,Japan,Q2 2024,76,1.4
+Corona,APAC,Japan,Q3 2024,76,3.4
+Corona,APAC,Japan,Q4 2024,76,3.8
+Corona,APAC,Japan,Q1 2025,76,2.2
+Corona,APAC,India,Q1 2024,74,3.4
+Corona,APAC,India,Q2 2024,74,1.4
+Corona,APAC,India,Q3 2024,74,3.4
+Corona,APAC,India,Q4 2024,74,3.8
+Corona,APAC,India,Q1 2025,74,2.2
+Stella Artois,North America,USA,Q1 2024,82,3.4
+Stella Artois,North America,USA,Q2 2024,82,1.4
+Stella Artois,North America,USA,Q3 2024,82,3.4
+Stella Artois,North America,USA,Q4 2024,82,3.8
+Stella Artois,North America,USA,Q1 2025,82,2.2
+Stella Artois,North America,Canada,Q1 2024,74,3.4
+Stella Artois,North America,Canada,Q2 2024,74,1.4
+Stella Artois,North America,Canada,Q3 2024,74,3.4
+Stella Artois,North America,Canada,Q4 2024,74,3.8
+Stella Artois,North America,Canada,Q1 2025,74,2.2
+Stella Artois,North America,Mexico,Q1 2024,75,3.4
+Stella Artois,North America,Mexico,Q2 2024,75,1.4
+Stella Artois,North America,Mexico,Q3 2024,75,3.4
+Stella Artois,North America,Mexico,Q4 2024,75,3.8
+Stella Artois,North America,Mexico,Q1 2025,75,2.2
+Stella Artois,EMEA,UK,Q1 2024,96,3.4
+Stella Artois,EMEA,UK,Q2 2024,96,1.4
+Stella Artois,EMEA,UK,Q3 2024,96,3.4
+Stella Artois,EMEA,UK,Q4 2024,96,3.8
+Stella Artois,EMEA,UK,Q1 2025,96,2.2
+Stella Artois,EMEA,Germany,Q1 2024,80,3.4
+Stella Artois,EMEA,Germany,Q2 2024,80,1.4
+Stella Artois,EMEA,Germany,Q3 2024,80,3.4
+Stella Artois,EMEA,Germany,Q4 2024,80,3.8
+Stella Artois,EMEA,Germany,Q1 2025,80,2.2
+Stella Artois,EMEA,Belgium,Q1 2024,95,3.4
+Stella Artois,EMEA,Belgium,Q2 2024,95,1.4
+Stella Artois,EMEA,Belgium,Q3 2024,95,3.4
+Stella Artois,EMEA,Belgium,Q4 2024,95,3.8
+Stella Artois,EMEA,Belgium,Q1 2025,95,2.2
+Stella Artois,LATAM,Brazil,Q1 2024,83,3.4
+Stella Artois,LATAM,Brazil,Q2 2024,83,1.4
+Stella Artois,LATAM,Brazil,Q3 2024,83,3.4
+Stella Artois,LATAM,Brazil,Q4 2024,83,3.8
+Stella Artois,LATAM,Brazil,Q1 2025,83,2.2
+Stella Artois,LATAM,Colombia,Q1 2024,89,3.4
+Stella Artois,LATAM,Colombia,Q2 2024,89,1.4
+Stella Artois,LATAM,Colombia,Q3 2024,89,3.4
+Stella Artois,LATAM,Colombia,Q4 2024,89,3.8
+Stella Artois,LATAM,Colombia,Q1 2025,89,2.2
+Stella Artois,LATAM,Argentina,Q1 2024,96,3.4
+Stella Artois,LATAM,Argentina,Q2 2024,96,1.4
+Stella Artois,LATAM,Argentina,Q3 2024,96,3.4
+Stella Artois,LATAM,Argentina,Q4 2024,96,3.8
+Stella Artois,LATAM,Argentina,Q1 2025,96,2.2
+Stella Artois,APAC,China,Q1 2024,92,3.4
+Stella Artois,APAC,China,Q2 2024,92,1.4
+Stella Artois,APAC,China,Q3 2024,92,3.4
+Stella Artois,APAC,China,Q4 2024,92,3.8
+Stella Artois,APAC,China,Q1 2025,92,2.2
+Stella Artois,APAC,Japan,Q1 2024,74,3.4
+Stella Artois,APAC,Japan,Q2 2024,74,1.4
+Stella Artois,APAC,Japan,Q3 2024,74,3.4
+Stella Artois,APAC,Japan,Q4 2024,74,3.8
+Stella Artois,APAC,Japan,Q1 2025,74,2.2
+Stella Artois,APAC,India,Q1 2024,92,3.4
+Stella Artois,APAC,India,Q2 2024,92,1.4
+Stella Artois,APAC,India,Q3 2024,92,3.4
+Stella Artois,APAC,India,Q4 2024,92,3.8
+Stella Artois,APAC,India,Q1 2025,92,2.2
+Michelob Ultra,North America,USA,Q1 2024,88,3.4
+Michelob Ultra,North America,USA,Q2 2024,88,1.4
+Michelob Ultra,North America,USA,Q3 2024,88,3.4
+Michelob Ultra,North America,USA,Q4 2024,88,3.8
+Michelob Ultra,North America,USA,Q1 2025,88,2.2
+Michelob Ultra,North America,Canada,Q1 2024,73,3.4
+Michelob Ultra,North America,Canada,Q2 2024,73,1.4
+Michelob Ultra,North America,Canada,Q3 2024,73,3.4
+Michelob Ultra,North America,Canada,Q4 2024,73,3.8
+Michelob Ultra,North America,Canada,Q1 2025,73,2.2
+Michelob Ultra,North America,Mexico,Q1 2024,87,3.4
+Michelob Ultra,North America,Mexico,Q2 2024,87,1.4
+Michelob Ultra,North America,Mexico,Q3 2024,87,3.4
+Michelob Ultra,North America,Mexico,Q4 2024,87,3.8
+Michelob Ultra,North America,Mexico,Q1 2025,87,2.2
+Michelob Ultra,EMEA,UK,Q1 2024,85,3.4
+Michelob Ultra,EMEA,UK,Q2 2024,85,1.4
+Michelob Ultra,EMEA,UK,Q3 2024,85,3.4
+Michelob Ultra,EMEA,UK,Q4 2024,85,3.8
+Michelob Ultra,EMEA,UK,Q1 2025,85,2.2
+Michelob Ultra,EMEA,Germany,Q1 2024,72,3.4
+Michelob Ultra,EMEA,Germany,Q2 2024,72,1.4
+Michelob Ultra,EMEA,Germany,Q3 2024,72,3.4
+Michelob Ultra,EMEA,Germany,Q4 2024,72,3.8
+Michelob Ultra,EMEA,Germany,Q1 2025,72,2.2
+Michelob Ultra,EMEA,Belgium,Q1 2024,77,3.4
+Michelob Ultra,EMEA,Belgium,Q2 2024,77,1.4
+Michelob Ultra,EMEA,Belgium,Q3 2024,77,3.4
+Michelob Ultra,EMEA,Belgium,Q4 2024,77,3.8
+Michelob Ultra,EMEA,Belgium,Q1 2025,77,2.2
+Michelob Ultra,LATAM,Brazil,Q1 2024,79,3.4
+Michelob Ultra,LATAM,Brazil,Q2 2024,79,1.4
+Michelob Ultra,LATAM,Brazil,Q3 2024,79,3.4
+Michelob Ultra,LATAM,Brazil,Q4 2024,79,3.8
+Michelob Ultra,LATAM,Brazil,Q1 2025,79,2.2
+Michelob Ultra,LATAM,Colombia,Q1 2024,92,3.4
+Michelob Ultra,LATAM,Colombia,Q2 2024,92,1.4
+Michelob Ultra,LATAM,Colombia,Q3 2024,92,3.4
+Michelob Ultra,LATAM,Colombia,Q4 2024,92,3.8
+Michelob Ultra,LATAM,Colombia,Q1 2025,92,2.2
+Michelob Ultra,LATAM,Argentina,Q1 2024,85,3.4
+Michelob Ultra,LATAM,Argentina,Q2 2024,85,1.4
+Michelob Ultra,LATAM,Argentina,Q3 2024,85,3.4
+Michelob Ultra,LATAM,Argentina,Q4 2024,85,3.8
+Michelob Ultra,LATAM,Argentina,Q1 2025,85,2.2
+Michelob Ultra,APAC,China,Q1 2024,75,3.4
+Michelob Ultra,APAC,China,Q2 2024,75,1.4
+Michelob Ultra,APAC,China,Q3 2024,75,3.4
+Michelob Ultra,APAC,China,Q4 2024,75,3.8
+Michelob Ultra,APAC,China,Q1 2025,75,2.2
+Michelob Ultra,APAC,Japan,Q1 2024,76,3.4
+Michelob Ultra,APAC,Japan,Q2 2024,76,1.4
+Michelob Ultra,APAC,Japan,Q3 2024,76,3.4
+Michelob Ultra,APAC,Japan,Q4 2024,76,3.8
+Michelob Ultra,APAC,Japan,Q1 2025,76,2.2
+Michelob Ultra,APAC,India,Q1 2024,85,3.4
+Michelob Ultra,APAC,India,Q2 2024,85,1.4
+Michelob Ultra,APAC,India,Q3 2024,85,3.4
+Michelob Ultra,APAC,India,Q4 2024,85,3.8
+Michelob Ultra,APAC,India,Q1 2025,85,2.2
+Beck's,North America,USA,Q1 2024,77,3.4
+Beck's,North America,USA,Q2 2024,77,1.4
+Beck's,North America,USA,Q3 2024,77,3.4
+Beck's,North America,USA,Q4 2024,77,3.8
+Beck's,North America,USA,Q1 2025,77,2.2
+Beck's,North America,Canada,Q1 2024,75,3.4
+Beck's,North America,Canada,Q2 2024,75,1.4
+Beck's,North America,Canada,Q3 2024,75,3.4
+Beck's,North America,Canada,Q4 2024,75,3.8
+Beck's,North America,Canada,Q1 2025,75,2.2
+Beck's,North America,Mexico,Q1 2024,89,3.4
+Beck's,North America,Mexico,Q2 2024,89,1.4
+Beck's,North America,Mexico,Q3 2024,89,3.4
+Beck's,North America,Mexico,Q4 2024,89,3.8
+Beck's,North America,Mexico,Q1 2025,89,2.2
+Beck's,EMEA,UK,Q1 2024,73,3.4
+Beck's,EMEA,UK,Q2 2024,73,1.4
+Beck's,EMEA,UK,Q3 2024,73,3.4
+Beck's,EMEA,UK,Q4 2024,73,3.8
+Beck's,EMEA,UK,Q1 2025,73,2.2
+Beck's,EMEA,Germany,Q1 2024,89,3.4
+Beck's,EMEA,Germany,Q2 2024,89,1.4
+Beck's,EMEA,Germany,Q3 2024,89,3.4
+Beck's,EMEA,Germany,Q4 2024,89,3.8
+Beck's,EMEA,Germany,Q1 2025,89,2.2
+Beck's,EMEA,Belgium,Q1 2024,94,3.4
+Beck's,EMEA,Belgium,Q2 2024,94,1.4
+Beck's,EMEA,Belgium,Q3 2024,94,3.4
+Beck's,EMEA,Belgium,Q4 2024,94,3.8
+Beck's,EMEA,Belgium,Q1 2025,94,2.2
+Beck's,LATAM,Brazil,Q1 2024,84,3.4
+Beck's,LATAM,Brazil,Q2 2024,84,1.4
+Beck's,LATAM,Brazil,Q3 2024,84,3.4
+Beck's,LATAM,Brazil,Q4 2024,84,3.8
+Beck's,LATAM,Brazil,Q1 2025,84,2.2
+Beck's,LATAM,Colombia,Q1 2024,95,3.4
+Beck's,LATAM,Colombia,Q2 2024,95,1.4
+Beck's,LATAM,Colombia,Q3 2024,95,3.4
+Beck's,LATAM,Colombia,Q4 2024,95,3.8
+Beck's,LATAM,Colombia,Q1 2025,95,2.2
+Beck's,LATAM,Argentina,Q1 2024,84,3.4
+Beck's,LATAM,Argentina,Q2 2024,84,1.4
+Beck's,LATAM,Argentina,Q3 2024,84,3.4
+Beck's,LATAM,Argentina,Q4 2024,84,3.8
+Beck's,LATAM,Argentina,Q1 2025,84,2.2
+Beck's,APAC,China,Q1 2024,81,3.4
+Beck's,APAC,China,Q2 2024,81,1.4
+Beck's,APAC,China,Q3 2024,81,3.4
+Beck's,APAC,China,Q4 2024,81,3.8
+Beck's,APAC,China,Q1 2025,81,2.2
+Beck's,APAC,Japan,Q1 2024,88,3.4
+Beck's,APAC,Japan,Q2 2024,88,1.4
+Beck's,APAC,Japan,Q3 2024,88,3.4
+Beck's,APAC,Japan,Q4 2024,88,3.8
+Beck's,APAC,Japan,Q1 2025,88,2.2
+Beck's,APAC,India,Q1 2024,90,3.4
+Beck's,APAC,India,Q2 2024,90,1.4
+Beck's,APAC,India,Q3 2024,90,3.4
+Beck's,APAC,India,Q4 2024,90,3.8
+Beck's,APAC,India,Q1 2025,90,2.2

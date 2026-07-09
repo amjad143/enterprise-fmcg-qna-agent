@@ -1,0 +1,16 @@
+brand,sku,category,abv_pct,pack_size,launch_year
+Budweiser,BUD-100,Lager,4.2,330ml,2018
+Budweiser,BUD-101,Premium Lager,4.6,500ml,2019
+Budweiser,BUD-102,Light Beer,5.0,12-pack,2020
+Corona,COR-100,Lager,4.2,330ml,2018
+Corona,COR-101,Premium Lager,4.6,500ml,2019
+Corona,COR-102,Light Beer,5.0,12-pack,2020
+Stella Artois,STE-100,Lager,4.2,330ml,2018
+Stella Artois,STE-101,Premium Lager,4.6,500ml,2019
+Stella Artois,STE-102,Light Beer,5.0,12-pack,2020
+Michelob Ultra,MIC-100,Lager,4.2,330ml,2018
+Michelob Ultra,MIC-101,Premium Lager,4.6,500ml,2019
+Michelob Ultra,MIC-102,Light Beer,5.0,12-pack,2020
+Beck's,BEC-100,Lager,4.2,330ml,2018
+Beck's,BEC-101,Premium Lager,4.6,500ml,2019
+Beck's,BEC-102,Light Beer,5.0,12-pack,2020

@@ -1,0 +1,101 @@
+brand,region,quarter,spend_usd_m,impressions_m,roi_pct,channel
+Budweiser,North America,Q1 2024,3.4,142,137,Digital
+Budweiser,North America,Q2 2024,3.4,142,129,Digital
+Budweiser,North America,Q3 2024,3.4,142,146,Digital
+Budweiser,North America,Q4 2024,3.4,142,127,Digital
+Budweiser,North America,Q1 2025,3.4,142,130,Digital
+Budweiser,EMEA,Q1 2024,1.5,63,137,Digital
+Budweiser,EMEA,Q2 2024,1.5,63,129,Digital
+Budweiser,EMEA,Q3 2024,1.5,63,146,Digital
+Budweiser,EMEA,Q4 2024,1.5,63,127,Digital
+Budweiser,EMEA,Q1 2025,1.5,63,130,Digital
+Budweiser,LATAM,Q1 2024,1.8,75,137,Digital
+Budweiser,LATAM,Q2 2024,1.8,75,129,Digital
+Budweiser,LATAM,Q3 2024,1.8,75,146,Digital
+Budweiser,LATAM,Q4 2024,1.8,75,127,Digital
+Budweiser,LATAM,Q1 2025,1.8,75,130,Digital
+Budweiser,APAC,Q1 2024,4.8,201,137,Digital
+Budweiser,APAC,Q2 2024,4.8,201,129,Digital
+Budweiser,APAC,Q3 2024,4.8,201,146,Digital
+Budweiser,APAC,Q4 2024,4.8,201,127,Digital
+Budweiser,APAC,Q1 2025,4.8,201,130,Digital
+Corona,North America,Q1 2024,8.4,352,110,TV
+Corona,North America,Q2 2024,8.4,352,111,TV
+Corona,North America,Q3 2024,8.4,352,146,TV
+Corona,North America,Q4 2024,8.4,352,116,TV
+Corona,North America,Q1 2025,8.4,352,135,TV
+Corona,EMEA,Q1 2024,6.5,273,110,TV
+Corona,EMEA,Q2 2024,6.5,273,111,TV
+Corona,EMEA,Q3 2024,6.5,273,146,TV
+Corona,EMEA,Q4 2024,6.5,273,116,TV
+Corona,EMEA,Q1 2025,6.5,273,135,TV
+Corona,LATAM,Q1 2024,6.8,285,110,TV
+Corona,LATAM,Q2 2024,6.8,285,111,TV
+Corona,LATAM,Q3 2024,6.8,285,146,TV
+Corona,LATAM,Q4 2024,6.8,285,116,TV
+Corona,LATAM,Q1 2025,6.8,285,135,TV
+Corona,APAC,Q1 2024,8.2,344,110,TV
+Corona,APAC,Q2 2024,8.2,344,111,TV
+Corona,APAC,Q3 2024,8.2,344,146,TV
+Corona,APAC,Q4 2024,8.2,344,116,TV
+Corona,APAC,Q1 2025,8.2,344,135,TV
+Stella Artois,North America,Q1 2024,2.2,92,143,TV
+Stella Artois,North America,Q2 2024,2.2,92,138,TV
+Stella Artois,North America,Q3 2024,2.2,92,134,TV
+Stella Artois,North America,Q4 2024,2.2,92,110,TV
+Stella Artois,North America,Q1 2025,2.2,92,138,TV
+Stella Artois,EMEA,Q1 2024,7.4,310,143,TV
+Stella Artois,EMEA,Q2 2024,7.4,310,138,TV
+Stella Artois,EMEA,Q3 2024,7.4,310,134,TV
+Stella Artois,EMEA,Q4 2024,7.4,310,110,TV
+Stella Artois,EMEA,Q1 2025,7.4,310,138,TV
+Stella Artois,LATAM,Q1 2024,8.6,361,143,TV
+Stella Artois,LATAM,Q2 2024,8.6,361,138,TV
+Stella Artois,LATAM,Q3 2024,8.6,361,134,TV
+Stella Artois,LATAM,Q4 2024,8.6,361,110,TV
+Stella Artois,LATAM,Q1 2025,8.6,361,138,TV
+Stella Artois,APAC,Q1 2024,9.1,382,143,TV
+Stella Artois,APAC,Q2 2024,9.1,382,138,TV
+Stella Artois,APAC,Q3 2024,9.1,382,134,TV
+Stella Artois,APAC,Q4 2024,9.1,382,110,TV
+Stella Artois,APAC,Q1 2025,9.1,382,138,TV
+Michelob Ultra,North America,Q1 2024,4.9,205,112,TV
+Michelob Ultra,North America,Q2 2024,4.9,205,147,TV
+Michelob Ultra,North America,Q3 2024,4.9,205,144,TV
+Michelob Ultra,North America,Q4 2024,4.9,205,113,TV
+Michelob Ultra,North America,Q1 2025,4.9,205,113,TV
+Michelob Ultra,EMEA,Q1 2024,6.9,289,112,TV
+Michelob Ultra,EMEA,Q2 2024,6.9,289,147,TV
+Michelob Ultra,EMEA,Q3 2024,6.9,289,144,TV
+Michelob Ultra,EMEA,Q4 2024,6.9,289,113,TV
+Michelob Ultra,EMEA,Q1 2025,6.9,289,113,TV
+Michelob Ultra,LATAM,Q1 2024,7.2,302,112,TV
+Michelob Ultra,LATAM,Q2 2024,7.2,302,147,TV
+Michelob Ultra,LATAM,Q3 2024,7.2,302,144,TV
+Michelob Ultra,LATAM,Q4 2024,7.2,302,113,TV
+Michelob Ultra,LATAM,Q1 2025,7.2,302,113,TV
+Michelob Ultra,APAC,Q1 2024,8.6,361,112,TV
+Michelob Ultra,APAC,Q2 2024,8.6,361,147,TV
+Michelob Ultra,APAC,Q3 2024,8.6,361,144,TV
+Michelob Ultra,APAC,Q4 2024,8.6,361,113,TV
+Michelob Ultra,APAC,Q1 2025,8.6,361,113,TV
+Beck's,North America,Q1 2024,2.3,96,144,Digital
+Beck's,North America,Q2 2024,2.3,96,149,Digital
+Beck's,North America,Q3 2024,2.3,96,113,Digital
+Beck's,North America,Q4 2024,2.3,96,145,Digital
+Beck's,North America,Q1 2025,2.3,96,126,Digital
+Beck's,EMEA,Q1 2024,2.7,113,144,Digital
+Beck's,EMEA,Q2 2024,2.7,113,149,Digital
+Beck's,EMEA,Q3 2024,2.7,113,113,Digital
+Beck's,EMEA,Q4 2024,2.7,113,145,Digital
+Beck's,EMEA,Q1 2025,2.7,113,126,Digital
+Beck's,LATAM,Q1 2024,6.2,260,144,Digital
+Beck's,LATAM,Q2 2024,6.2,260,149,Digital
+Beck's,LATAM,Q3 2024,6.2,260,113,Digital
+Beck's,LATAM,Q4 2024,6.2,260,145,Digital
+Beck's,LATAM,Q1 2025,6.2,260,126,Digital
+Beck's,APAC,Q1 2024,1.2,50,144,Digital
+Beck's,APAC,Q2 2024,1.2,50,149,Digital
+Beck's,APAC,Q3 2024,1.2,50,113,Digital
+Beck's,APAC,Q4 2024,1.2,50,145,Digital
+Beck's,APAC,Q1 2025,1.2,50,126,Digital

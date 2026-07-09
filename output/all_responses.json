@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-07-09T10:18:37.567452+00:00",
+  "demo_mode": "1",
+  "session_id": "9ad74786-0dcc-4892-9ff8-65395365cfb6",
+  "total_questions": 12,
+  "responses": [
+    {
+      "index": 1,
+      "question": "Hello",
+      "intent": "greeting",
+      "sub_agents_used": [],
+      "sources": [],
+      "follow_up_suggestions": [
+        "What can you do?",
+        "List available KPIs"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 2.13,
+      "clarification": "",
+      "model_usage": {},
+      "answer": "Hello! I'm the FMCG Insights Copilot for AB InBev GCC. Ask me about sales, marketing, distribution, or brand strategy documents."
+    },
+    {
+      "index": 2,
+      "question": "What can you do?",
+      "intent": "capabilities",
+      "sub_agents_used": [],
+      "sources": [],
+      "follow_up_suggestions": [],
+      "validation_score": 1.0,
+      "latency_ms": 0.2,
+      "clarification": "",
+      "model_usage": {},
+      "answer": "I am the **AB InBev GCC Insights Copilot** prototype. I can help with:\n\n- **Structured analytics** — revenue, volume, ROI, distribution from SQL datasets\n- **Policy & strategy documents** — brand playbooks with citations\n- **Hybrid Q&A** — combine numbers + narrative context\n- **Comparisons & trends** — across brands, regions, and quarters\n- **Metadata discovery** — available KPIs, tables, and documents\n- **Coding analytics** — pandas summaries on FMCG data\n- **External context** — industry snippets (demo mode)\n\nAsk me things like: *What was Budweiser revenue in North America for Q2 2024?* or\n*Compare Corona ROI vs spend in LATAM.*"
+    },
+    {
+      "index": 3,
+      "question": "What KPIs and datasets are available?",
+      "intent": "metadata",
+      "sub_agents_used": [
+        "metadata"
+      ],
+      "sources": [
+        "business_hierarchy.json",
+        "schema"
+      ],
+      "follow_up_suggestions": [
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 4.64,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 1
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Available datasets (SQL tables)**\n`distribution_metrics`, `marketing_campaigns`, `product_catalog`, `sales_performance`\n\n**KPIs**\n`revenue_usd_m`, `volume_hl`, `market_share_pct`, `spend_usd_m`, `roi_pct`, `distribution_pct`, `out_of_stock_pct`\n\n**Dimensions**\nbrand, region, country, quarter, channel, category\n\n**Brands**\nBudweiser, Corona, Stella Artois, Michelob Ultra, Beck's\n\n**Regions**\nNorth America, EMEA, LATAM, APAC\n\n**Policy / strategy documents**\nbudweiser_brand_strategy_2024, corona_marketing_playbook, emea_pricing_guidelines, supply_chain_policy\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 4,
+      "question": "What was Budweiser revenue in North America for Q2 2024?",
+      "intent": "temporal",
+      "sub_agents_used": [
+        "structured"
+      ],
+      "sources": [
+        "brand",
+        "region",
+        "quarter"
+      ],
+      "follow_up_suggestions": [
+        "How does Budweiser distribution look in North America for Q3 2024?",
+        "Show marketing ROI trend for Budweiser in North America.",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 19.76,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 2
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Structured data result**\n\n```sql\nSELECT brand, region, quarter, revenue_usd_m, volume_hl, market_share_pct FROM sales_performance WHERE brand = 'Budweiser' AND region = 'North America' AND quarter = 'Q2 2024' ORDER BY quarter\n```\n\n| brand | region | quarter | revenue_usd_m | volume_hl | market_share_pct |\n| --- | --- | --- | --- | --- | --- |\n| Budweiser | North America | Q2 2024 | 1501.44 | 42540 | 9.2 |\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 5,
+      "question": "Compare Corona marketing ROI vs spend in LATAM across quarters",
+      "intent": "comparison",
+      "sub_agents_used": [
+        "structured"
+      ],
+      "sources": [
+        "brand",
+        "region",
+        "quarter"
+      ],
+      "follow_up_suggestions": [
+        "How does Corona distribution look in LATAM for Q3 2024?",
+        "Show marketing ROI trend for Corona in LATAM.",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 14.53,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 3
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Structured data result**\n\n```sql\nSELECT brand, region, quarter, spend_usd_m, impressions_m, roi_pct, channel FROM marketing_campaigns WHERE brand = 'Corona' AND region = 'LATAM' ORDER BY quarter\n```\n\n| brand | region | quarter | spend_usd_m | impressions_m | roi_pct | channel |\n| --- | --- | --- | --- | --- | --- | --- |\n| Corona | LATAM | Q1 2024 | 6.8 | 285 | 110 | TV |\n| Corona | LATAM | Q1 2025 | 6.8 | 285 | 135 | TV |\n| Corona | LATAM | Q2 2024 | 6.8 | 285 | 111 | TV |\n| Corona | LATAM | Q3 2024 | 6.8 | 285 | 146 | TV |\n| Corona | LATAM | Q4 2024 | 6.8 | 285 | 116 | TV |\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 6,
+      "question": "According to the supply chain policy, what triggers an escalation for out of stock?",
+      "intent": "unstructured",
+      "sub_agents_used": [
+        "unstructured"
+      ],
+      "sources": [
+        "supply_chain_policy",
+        "budweiser_brand_strategy_2024"
+      ],
+      "follow_up_suggestions": [
+        "What does the Corona playbook say about summer campaigns?",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 18.84,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 4
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Document excerpts**\n\n**Supply Chain Policy**\n# Supply Chain Excellence Policy\n\n**Entity tags:** distribution, out_of_stock, EMEA, APAC, all brands\n\n## Objectives\nMinimize **out_of_stock_pct** while optimizing warehouse fill rates for **Budweiser**, **Corona**, **Stella Artois**, **Michelob Ultra**, and **Beck's**.\n\n## Hierarchy\n```\nRegion → Country → DC → Retail outlet\n```\nSupported regions: **North America**, **EMEA**, **LATAM**, **APAC**.\n\n---\n\n**Supply Chain Policy**\n## Thresholds\n| Metric | Green | Amber | Red |\n|--------|-------|-------|-----|\n| distribution_pct | ≥ 90 | 80–89 | < 80 |\n| out_of_stock_pct | ≤ 2 | 2–4 | > 4 |\n\n## Escalation\nWhen **out_of_stock_pct** is Red for two consecutive quarters (e.g. **Q3 2024** and **Q4 2024**), trigger regional supply review.\n\n## Data sources\nStructured: `distribution_metrics` table. Unstructured: regional S&OP memos (this policy).\n\n*Source: Operations GCC, document ID: OPS-SC-2023-12*\n\n---\n\n**Budweiser Brand Strategy 2024**\n## KPI focus\n| KPI | 2024 target | Notes |\n|-----|-------------|-------|\n| revenue_usd_m | +4% YoY | Led by USA and Mexico |\n| volume_hl | +3% YoY | 12-pack and draft |\n| out_of_stock_pct | < 2.5% | Supply chain SLA |\n\n## Regional notes\n- **North America**: Michelob Ultra competes in light beer; Budweiser defends core lager.\n- **EMEA**: Stella Artois leads premium; Budweiser scales in UK on-trade.\n\n*Source: Brand Marketing — AB InBev GCC, document ID: BRD-BUD-2024-01*\n\n**Sources**\n- [Supply Chain Policy](supply_chain_policy) (score=0.52)\n- [Supply Chain Policy](supply_chain_policy) (score=0.43)\n- [Budweiser Brand Strategy 2024](budweiser_brand_strategy_2024) (score=0.17)\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 7,
+      "question": "What does the Corona marketing playbook say about summer campaigns?",
+      "intent": "unstructured",
+      "sub_agents_used": [
+        "unstructured"
+      ],
+      "sources": [
+        "corona_marketing_playbook"
+      ],
+      "follow_up_suggestions": [
+        "What does the Corona playbook say about summer campaigns?",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 1.79,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 5
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Document excerpts**\n\n**Corona Marketing Playbook**\n# Corona Marketing Playbook\n\n**Entity tags:** Corona, LATAM, North America, marketing, ROI, impressions\n\n## Brand positioning\nCorona is positioned as \"the beach beer\" with strong equity in **Mexico**, **Brazil**, and **USA** coastal markets.\n\n---\n\n**Corona Marketing Playbook**\n## Campaign framework\n- **Always-on digital** — maintain **impressions_m** above 50M per quarter in **Q2 2024** and **Q3 2024** (summer peak).\n- **ROI guardrails** — campaigns below **roi_pct** 100% require VP approval.\n- **Channel mix** — Digital 55%, OOH 25%, TV 20% in **LATAM**.\n\n---\n\n**Corona Marketing Playbook**\n## Overlap with sales data\nCorona **revenue_usd_m** in **LATAM** should correlate with distribution expansion in **Colombia** and **Argentina**. Cross-check **distribution_metrics** when **out_of_stock_pct** exceeds 3%.\n\n## Abbreviations\n- **ROI** = return on investment\n- **OOH** = out-of-home advertising\n- **HL** = hectoliters (volume unit)\n\n*Source: Marketing Center of Excellence, document ID: MKT-COR-2024-07*\n\n**Sources**\n- [Corona Marketing Playbook](corona_marketing_playbook) (score=0.60)\n- [Corona Marketing Playbook](corona_marketing_playbook) (score=0.40)\n- [Corona Marketing Playbook](corona_marketing_playbook) (score=0.40)\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 8,
+      "question": "What are latest industry trends for premium beer? (web)",
+      "intent": "temporal",
+      "sub_agents_used": [
+        "structured",
+        "web_search"
+      ],
+      "sources": [
+        "brand",
+        "region",
+        "quarter",
+        "https://example.com/beer-market-2024",
+        "https://example.com/latam-beverage"
+      ],
+      "follow_up_suggestions": [
+        "How does Budweiser distribution look in North America for Q3 2024?",
+        "Show marketing ROI trend for Budweiser in North America.",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 13.95,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 6
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Structured data result**\n\n```sql\nSELECT brand, region, quarter, revenue_usd_m, volume_hl FROM sales_performance ORDER BY revenue_usd_m DESC LIMIT 10\n```\n\n| brand | region | quarter | revenue_usd_m | volume_hl |\n| --- | --- | --- | --- | --- |\n| Stella Artois | LATAM | Q4 2024 | 1558.8 | 44166 |\n| Budweiser | LATAM | Q2 2024 | 1557.72 | 44135 |\n| Corona | LATAM | Q1 2025 | 1556.04 | 44087 |\n| Beck's | LATAM | Q2 2024 | 1553.16 | 44006 |\n| Beck's | EMEA | Q1 2025 | 1545.24 | 43781 |\n| Stella Artois | North America | Q1 2025 | 1543.32 | 43727 |\n| Michelob Ultra | APAC | Q1 2025 | 1543.08 | 43720 |\n| Corona | LATAM | Q4 2024 | 1540.32 | 43642 |\n| Corona | EMEA | Q3 2024 | 1538.4 | 43588 |\n| Beck's | EMEA | Q4 2024 | 1529.52 | 43336 |\n\n**External context (demo curated search)**\n\n**Global beer market outlook 2024**\nPremium and light beer segments continue to outpace standard lager in North America. Digital marketing ROI remains a focus for major brewers.\n_https://example.com/beer-market-2024_\n\n**LATAM beverage trends**\nCorona and local premium brands see summer volume peaks in Mexico and Brazil.\n_https://example.com/latam-beverage_\n\n_Note: Production deployment would use a live search API with caching and source verification._\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 9,
+      "question": "Run python to calculate top brands by revenue and marketing efficiency",
+      "intent": "coding",
+      "sub_agents_used": [
+        "coding"
+      ],
+      "sources": [],
+      "follow_up_suggestions": [
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 0.8,
+      "latency_ms": 0.94,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 7
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\nCoding agent error: __import__ not found\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters.\n\n**Assumptions & limitations**\n- One or more data sources returned errors (see sub-agent output)."
+    },
+    {
+      "index": 10,
+      "question": "How did Stella Artois revenue in EMEA change from Q4 2024 to Q1 2025?",
+      "intent": "temporal",
+      "sub_agents_used": [
+        "structured"
+      ],
+      "sources": [
+        "brand",
+        "region",
+        "quarter"
+      ],
+      "follow_up_suggestions": [
+        "How does Stella Artois distribution look in EMEA for Q3 2024?",
+        "Show marketing ROI trend for Stella Artois in EMEA.",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 10.11,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 8
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Structured data result**\n\n```sql\nSELECT brand, region, quarter, revenue_usd_m, volume_hl, market_share_pct FROM sales_performance WHERE brand = 'Stella Artois' AND region = 'EMEA' AND quarter = 'Q4 2024' AND quarter IN ('Q4 2024', 'Q1 2025') ORDER BY quarter\n```\n\n| brand | region | quarter | revenue_usd_m | volume_hl | market_share_pct |\n| --- | --- | --- | --- | --- | --- |\n| Stella Artois | EMEA | Q4 2024 | 965.04 | 27342 | 8.9 |\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 11,
+      "question": "What is Budweiser distribution in Germany for Q3 2024?",
+      "intent": "temporal",
+      "sub_agents_used": [
+        "structured"
+      ],
+      "sources": [
+        "brand",
+        "region",
+        "country"
+      ],
+      "follow_up_suggestions": [
+        "How does Budweiser distribution look in North America for Q3 2024?",
+        "Show marketing ROI trend for Budweiser in North America.",
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 9.59,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 9
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Structured data result**\n\n```sql\nSELECT brand, region, country, quarter, distribution_pct, out_of_stock_pct FROM distribution_metrics WHERE brand = 'Budweiser' AND country = 'Germany' AND quarter = 'Q3 2024' ORDER BY quarter LIMIT 20\n```\n\n| brand | region | country | quarter | distribution_pct | out_of_stock_pct |\n| --- | --- | --- | --- | --- | --- |\n| Budweiser | EMEA | Germany | Q3 2024 | 84 | 3.4 |\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    },
+    {
+      "index": 12,
+      "question": "Show me metadata for available brands and regions",
+      "intent": "metadata",
+      "sub_agents_used": [
+        "metadata"
+      ],
+      "sources": [
+        "business_hierarchy.json",
+        "schema"
+      ],
+      "follow_up_suggestions": [
+        "What KPIs and tables are available?"
+      ],
+      "validation_score": 1.0,
+      "latency_ms": 3.55,
+      "clarification": "",
+      "model_usage": {
+        "router": "gpt-4o-mini",
+        "calls": 10
+      },
+      "answer": "Based on internal FMCG data and documents:\n\n\n**Available datasets (SQL tables)**\n`distribution_metrics`, `marketing_campaigns`, `product_catalog`, `sales_performance`\n\n**KPIs**\n`revenue_usd_m`, `volume_hl`, `market_share_pct`, `spend_usd_m`, `roi_pct`, `distribution_pct`, `out_of_stock_pct`\n\n**Dimensions**\nbrand, region, country, quarter, channel, category\n\n**Brands**\nBudweiser, Corona, Stella Artois, Michelob Ultra, Beck's\n\n**Regions**\nNorth America, EMEA, LATAM, APAC\n\n**Policy / strategy documents**\nbudweiser_brand_strategy_2024, corona_marketing_playbook, emea_pricing_guidelines, supply_chain_policy\n\n\n**Synthesis**: Combined structured metrics and policy documents for the same brands, regions, and quarters."
+    }
+  ]
+}

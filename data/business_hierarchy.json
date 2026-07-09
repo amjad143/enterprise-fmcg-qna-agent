@@ -1,0 +1,78 @@
+{
+  "company": "AB InBev GCC",
+  "regions": {
+    "North America": {
+      "countries": [
+        "USA",
+        "Canada",
+        "Mexico"
+      ],
+      "brands_active": [
+        "Budweiser",
+        "Corona",
+        "Stella Artois",
+        "Michelob Ultra",
+        "Beck's"
+      ]
+    },
+    "EMEA": {
+      "countries": [
+        "UK",
+        "Germany",
+        "Belgium"
+      ],
+      "brands_active": [
+        "Budweiser",
+        "Corona",
+        "Stella Artois",
+        "Michelob Ultra",
+        "Beck's"
+      ]
+    },
+    "LATAM": {
+      "countries": [
+        "Brazil",
+        "Colombia",
+        "Argentina"
+      ],
+      "brands_active": [
+        "Budweiser",
+        "Corona",
+        "Stella Artois",
+        "Michelob Ultra",
+        "Beck's"
+      ]
+    },
+    "APAC": {
+      "countries": [
+        "China",
+        "Japan",
+        "India"
+      ],
+      "brands_active": [
+        "Budweiser",
+        "Corona",
+        "Stella Artois",
+        "Michelob Ultra",
+        "Beck's"
+      ]
+    }
+  },
+  "kpis": [
+    "revenue_usd_m",
+    "volume_hl",
+    "market_share_pct",
+    "spend_usd_m",
+    "roi_pct",
+    "distribution_pct",
+    "out_of_stock_pct"
+  ],
+  "dimensions": [
+    "brand",
+    "region",
+    "country",
+    "quarter",
+    "channel",
+    "category"
+  ]
+}
