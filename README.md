@@ -69,20 +69,6 @@ DEMO_MODE=0
 
 Uses `gpt-4o-mini` for optional intent refine, NL→SQL fallback, and answer synthesis.
 
-## GitHub submission
-
-1. Create a new GitHub repository
-2. Push this `fmcg_qna_agent` folder (or entire repo root)
-3. Share the link in your reply email
-
-```bash
-git init
-git add .
-git commit -m "FMCG enterprise QNA multi-agent assessment submission"
-git remote add origin https://github.com/<you>/fmcg-qna-agent.git
-git push -u origin main
-```
-
 ## Author
 
 Amjad Khan Pathan — AI Engineer assessment submission
